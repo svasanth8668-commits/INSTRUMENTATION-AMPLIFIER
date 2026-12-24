@@ -25,15 +25,16 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 # TABULATION:
 | S.No | V1 (Volts) | V2 (Volts) | Vo = (Rf/R1)[1 + (2R’/R)] (V2 − V1) (Theoretical) | Vo (Practical) |
 |------|------------|------------|---------------------------------------------------|----------------|
-| 1    |            |            |                                                   |                |
-| 2    |            |            |                                                   |                |
-| 3    |            |            |                                                   |                |
+| 1    |     1      |    0.5     |                       2.70                        |     2.63       |
+| 2    |     2      |     1      |                       5.24                        |     5.01       |
+| 3    |     3      |    1.5     |                       8.10                        |     7.60       |
 # MODEL GRAPH:
 
 <img width="678" height="334" alt="image" src="https://github.com/user-attachments/assets/137f0429-9132-4da7-8832-c19c000f1db8" />
 
 # PRACTICAL GRAPH:
-PASTE UR GRAPH HERE.
+<img width="1352" height="1600" alt="image" src="https://github.com/user-attachments/assets/60ca8745-2ba1-4583-8598-ef8864cedbe0" />
+
 
 # PROCEDURE:
 
@@ -44,6 +45,10 @@ PASTE UR GRAPH HERE.
 5.	By varying the value of RG, measure the output voltage for common mode and differential mode operation. Since RG is selected as constant value, provide different input value of V1 and V2.
 6.	Check the theoretical value with the experimental value.
 7.	The output voltage is obtained in the Multimeter and the input and output voltage waveforms are plotted in a graph sheet.
+
+## SIMULATED OUTPUT ##
+<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/f83fdad9-2071-4787-82c6-b97dfeb9c974" />
+
 
   # RESULT:
 Thus an instrumentation amplifier was constructed and  tested using op-amp IC 741.
